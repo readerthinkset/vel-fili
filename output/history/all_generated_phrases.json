@@ -26928,7 +26928,28 @@
       "transliteration": "Gusto ko, yung crispy at masarap.",
       "category": "Restaurant",
       "generated_at": "2026-11-28T17:09:56.466096"
+    },
+    {
+      "english": "Mainit ngayon, grabe ang init.",
+      "filipino": "Maanit ngayon, grabe ang init.",
+      "transliteration": "Maanit ngayon, grabe ang init.",
+      "category": "Weather",
+      "generated_at": "2026-11-28T22:34:21.426671"
+    },
+    {
+      "english": "Maulan kanina, pero humina na.",
+      "filipino": "Maulan kanina, pero humina na.",
+      "transliteration": "Maulan kanina, pero humina na.",
+      "category": "Weather",
+      "generated_at": "2026-11-28T22:34:21.426684"
+    },
+    {
+      "english": "Nagpapaputi ang ulap, parang sasama.",
+      "filipino": "Nagpapaputi ang ulap, parang sasama.",
+      "transliteration": "Nagpapaputi ang ulap, parang sasama.",
+      "category": "Weather",
+      "generated_at": "2026-11-28T22:34:21.426685"
     }
   ],
-  "last_updated": "2026-11-28T17:09:56.466098"
+  "last_updated": "2026-11-28T22:34:21.426686"
 }
