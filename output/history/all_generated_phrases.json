@@ -27012,7 +27012,28 @@
       "transliteration": "Pweh-deh koh bahng ting-nahn nang mah-lah-pee-tahn?",
       "category": "Shopping",
       "generated_at": "2026-11-29T22:49:07.591036"
+    },
+    {
+      "english": "Hi, kumusta ka ngayon?",
+      "filipino": "Hi, kumusta ka ngayon?",
+      "transliteration": "Hi, kumusta ka ngayon?",
+      "category": "Greetings",
+      "generated_at": "2026-11-30T08:55:08.356827"
+    },
+    {
+      "english": "Good to see you today.",
+      "filipino": "Masaya akong makita ka ngayon.",
+      "transliteration": "Masaya akong makita ka ngayon.",
+      "category": "Greetings",
+      "generated_at": "2026-11-30T08:55:08.356840"
+    },
+    {
+      "english": "How’s your day going so far?",
+      "filipino": "Kumusta ang araw mo ngayon?",
+      "transliteration": "Kumusta ang araw mo ngayon?",
+      "category": "Greetings",
+      "generated_at": "2026-11-30T08:55:08.356842"
     }
   ],
-  "last_updated": "2026-11-29T22:49:07.591037"
+  "last_updated": "2026-11-30T08:55:08.356844"
 }
