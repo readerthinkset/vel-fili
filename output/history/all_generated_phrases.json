@@ -27033,7 +27033,28 @@
       "transliteration": "Kumusta ang araw mo ngayon?",
       "category": "Greetings",
       "generated_at": "2026-11-30T08:55:08.356842"
+    },
+    {
+      "english": "Feel grateful, kahit sa maliliit lang.",
+      "filipino": "Maging grateful, kahit sa maliliit lang.",
+      "transliteration": "May-ging GRA-tel, kahit sa ma-LI-liit lang",
+      "category": "Happiness",
+      "generated_at": "2026-11-30T21:40:25.880670"
+    },
+    {
+      "english": "Today, piliin mo ang saya.",
+      "filipino": "Ngayong araw, piliin mo ang saya.",
+      "transliteration": "Ngay-ong a-raw, pi-liin mo ang sa-ya",
+      "category": "Happiness",
+      "generated_at": "2026-11-30T21:40:25.880682"
+    },
+    {
+      "english": "Count your blessings, one by one.",
+      "filipino": "Bilangin mo ang blessings, isa-isa.",
+      "transliteration": "Bi-LANG-in mo ang BLESS-ings, i-sa-i-sa",
+      "category": "Happiness",
+      "generated_at": "2026-11-30T21:40:25.880684"
     }
   ],
-  "last_updated": "2026-11-30T08:55:08.356844"
+  "last_updated": "2026-11-30T21:40:25.880686"
 }
