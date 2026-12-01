@@ -27075,7 +27075,28 @@
       "transliteration": "Kapit lang tayo, kakayanin natin.",
       "category": "Relationships",
       "generated_at": "2026-12-01T07:11:44.073271"
+    },
+    {
+      "english": "We greet older people first, always.",
+      "filipino": "Pagbati muna sa nakatatanda, palagi.",
+      "transliteration": "Pa-gba-ti mu-na sa na-ka-ta-tan-da, palu-gi",
+      "category": "Culture",
+      "generated_at": "2026-12-01T17:19:36.761155"
+    },
+    {
+      "english": "We use po and opo in conversation.",
+      "filipino": "Ginagamit ang po at opo sa usapan.",
+      "transliteration": "Gi-na-ga-mit ang po at o-po sa u-sa-pan",
+      "category": "Culture",
+      "generated_at": "2026-12-01T17:19:36.761171"
+    },
+    {
+      "english": "Beside the road, neighbors chat easily.",
+      "filipino": "Sa tabi ng daan, nag-uusap ang kapitbahay.",
+      "transliteration": "Sa ta-bi ng daan, na-g-u-u-sap ang ka-pit-ba-hay",
+      "category": "Culture",
+      "generated_at": "2026-12-01T17:19:36.761172"
     }
   ],
-  "last_updated": "2026-12-01T07:11:44.073273"
+  "last_updated": "2026-12-01T17:19:36.761174"
 }
