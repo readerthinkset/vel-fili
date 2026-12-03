@@ -27159,7 +27159,28 @@
       "transliteration": "Maging matatag, pero magsalita nang may kabaitan.",
       "category": "Balance",
       "generated_at": "2026-12-02T21:58:10.426725"
+    },
+    {
+      "english": "Where should I buy a SIM card?",
+      "filipino": "Saan ako puwedeng bumili ng SIM card?",
+      "transliteration": "Saan ako puwedeng bumili ng SIM card?",
+      "category": "Travel",
+      "generated_at": "2026-12-03T10:36:41.569265"
+    },
+    {
+      "english": "How much is this, anyway?",
+      "filipino": "Magkano ba ito, anyway?",
+      "transliteration": "Magkano ba ito, anyway?",
+      "category": "Travel",
+      "generated_at": "2026-12-03T10:36:41.569281"
+    },
+    {
+      "english": "Do you have this in English?",
+      "filipino": "Mayroon ba nito sa English?",
+      "transliteration": "Mayroon ba nito sa English?",
+      "category": "Travel",
+      "generated_at": "2026-12-03T10:36:41.569283"
     }
   ],
-  "last_updated": "2026-12-02T21:58:10.426727"
+  "last_updated": "2026-12-03T10:36:41.569285"
 }
