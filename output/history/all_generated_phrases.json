@@ -27243,7 +27243,28 @@
       "transliteration": "Wag mong pilitin, ayos lang.",
       "category": "Inner Peace",
       "generated_at": "2026-12-04T17:21:54.409487"
+    },
+    {
+      "english": "Open the app, then try again.",
+      "filipino": "Buksan ang app, tapos subukan ulit.",
+      "transliteration": "Buksan ang app, tapos subukan ulit.",
+      "category": "Technology",
+      "generated_at": "2026-12-04T23:29:47.240672"
+    },
+    {
+      "english": "Update now, para smooth ang takbo.",
+      "filipino": "I-update na, para smooth ang takbo.",
+      "transliteration": "I-update na, para smooth ang takbo.",
+      "category": "Technology",
+      "generated_at": "2026-12-04T23:29:47.240685"
+    },
+    {
+      "english": "Turn off your data, save battery.",
+      "filipino": "I-off ang data, para makatipid sa battery.",
+      "transliteration": "I-off ang data, para makatipid sa battery.",
+      "category": "Technology",
+      "generated_at": "2026-12-04T23:29:47.240687"
     }
   ],
-  "last_updated": "2026-12-04T17:21:54.409490"
+  "last_updated": "2026-12-04T23:29:47.240689"
 }
