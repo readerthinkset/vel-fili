@@ -27285,7 +27285,28 @@
       "transliteration": "Kahel na mainit, pang-hapon lang.",
       "category": "Colors",
       "generated_at": "2026-12-05T08:17:04.177388"
+    },
+    {
+      "english": "Thank you for being there for me.",
+      "filipino": "Salamat, nandiyan ka para sa akin.",
+      "transliteration": "Sa-lamat, na-n’diyan ka pa-ra sa a-kin.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-05T17:28:20.877442"
+    },
+    {
+      "english": "I appreciate your help, big time.",
+      "filipino": "Maraming salamat sa tulong mo.",
+      "transliteration": "Ma-ra-ming sa-lamat sa tu-long mo.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-05T17:28:20.877456"
+    },
+    {
+      "english": "Thanks for checking on me today.",
+      "filipino": "Salamat sa pag-check sa akin ngayon.",
+      "transliteration": "Sa-lamat sa pag-chek sa a-kin ngu-yon.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-05T17:28:20.877458"
     }
   ],
-  "last_updated": "2026-12-05T08:17:04.177390"
+  "last_updated": "2026-12-05T17:28:20.877460"
 }
