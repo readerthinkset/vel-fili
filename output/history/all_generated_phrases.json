@@ -27348,7 +27348,28 @@
       "transliteration": "Huwag madali, saka ka sumagot.",
       "category": "Success",
       "generated_at": "2026-12-06T08:01:26.430750"
+    },
+    {
+      "english": "Be brave, Kahit konti lang ang tapang.",
+      "filipino": "Maging matapang, kahit konti lang ang tapang.",
+      "transliteration": "Maging ma-tapang, kahit konti lang ang tapang.",
+      "category": "Courage",
+      "generated_at": "2026-12-06T17:26:44.369949"
+    },
+    {
+      "english": "It’s okay to be scared, go anyway.",
+      "filipino": "Okay lang kabahan, ituloy mo pa rin.",
+      "transliteration": "Okay lang kabahan, ituloy mo pa rin.",
+      "category": "Courage",
+      "generated_at": "2026-12-06T17:26:44.369961"
+    },
+    {
+      "english": "Speak up, kahit mahina lang ang boses.",
+      "filipino": "Magsalita ka, kahit mahina lang boses.",
+      "transliteration": "Magsalita ka, kahit mahina lang boses.",
+      "category": "Courage",
+      "generated_at": "2026-12-06T17:26:44.369963"
     }
   ],
-  "last_updated": "2026-12-06T08:01:26.430753"
+  "last_updated": "2026-12-06T17:26:44.369981"
 }
