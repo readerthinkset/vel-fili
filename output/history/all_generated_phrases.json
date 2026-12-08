@@ -27474,7 +27474,28 @@
       "transliteration": "Mey fresh lumpia po ba ngayon",
       "category": "Restaurant",
       "generated_at": "2026-12-08T11:11:53.835044"
+    },
+    {
+      "english": "I feel a little lonely today.",
+      "filipino": "Medyo malungkot ako ngayon.",
+      "transliteration": "Medyo malungkot ako ngayon",
+      "category": "Feelings",
+      "generated_at": "2026-12-08T20:48:44.779154"
+    },
+    {
+      "english": "I’m tired, pero kakayanin ko pa.",
+      "filipino": "Pagod ako, pero kakayanin ko pa.",
+      "transliteration": "Pagod ako, pero kakayanin ko pa",
+      "category": "Feelings",
+      "generated_at": "2026-12-08T20:48:44.779188"
+    },
+    {
+      "english": "I’m okay now, wala nang bigat.",
+      "filipino": "Okay na ako ngayon, wala nang bigat.",
+      "transliteration": "Okay na ako ngayon, wala nang bigat",
+      "category": "Feelings",
+      "generated_at": "2026-12-08T20:48:44.779192"
     }
   ],
-  "last_updated": "2026-12-08T11:11:53.835045"
+  "last_updated": "2026-12-08T20:48:44.779195"
 }
