@@ -27453,7 +27453,28 @@
       "transliteration": "Bagalan mo lang, pero huwag tigil",
       "category": "Motivation",
       "generated_at": "2026-12-08T05:20:36.401408"
+    },
+    {
+      "english": "Excuse me, what’s your best seller?",
+      "filipino": "Excuse po, ano po ang best seller?",
+      "transliteration": "Ekskyuus po ano po ang best seller",
+      "category": "Restaurant",
+      "generated_at": "2026-12-08T11:11:53.835027"
+    },
+    {
+      "english": "Can I have garlic rice, please?",
+      "filipino": "Pwede po, garlic rice naman?",
+      "transliteration": "Pwede po garlick rais naman",
+      "category": "Restaurant",
+      "generated_at": "2026-12-08T11:11:53.835042"
+    },
+    {
+      "english": "Do you have fresh lumpia today?",
+      "filipino": "May fresh lumpia po ba ngayon?",
+      "transliteration": "Mey fresh lumpia po ba ngayon",
+      "category": "Restaurant",
+      "generated_at": "2026-12-08T11:11:53.835044"
     }
   ],
-  "last_updated": "2026-12-08T05:20:36.401410"
+  "last_updated": "2026-12-08T11:11:53.835045"
 }
