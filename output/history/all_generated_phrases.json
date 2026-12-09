@@ -27537,7 +27537,28 @@
       "transliteration": "May o-ras pa ta-yo, hu-wag mag-ma-da-li.",
       "category": "Time",
       "generated_at": "2026-12-09T11:54:26.382191"
+    },
+    {
+      "english": "The monkey grabs fruit, quick and careful.",
+      "filipino": "Kumakapit ang unggoy sa prutas, mabilis at maingat.",
+      "transliteration": "Ku-maka-pit ang uŋgoy sa prutas, ma-bilis at ma-ingat",
+      "category": "Animals",
+      "generated_at": "2026-12-09T23:42:01.942543"
+    },
+    {
+      "english": "A deer slips out, and looks around.",
+      "filipino": "Lumakabas ang usa, tapos tumitingin-tingin.",
+      "transliteration": "Lu-maka-labas ang usa, ta-pos tu-mi-tingin-tingin",
+      "category": "Animals",
+      "generated_at": "2026-12-09T23:42:01.942558"
+    },
+    {
+      "english": "The bee lands softly, then hums.",
+      "filipino": "Lumapag nang dahan-dahan ang bubuyog, saka humuhuni.",
+      "transliteration": "Lu-ma-lapag nang da-han-dahan ang bu-buyog, saka hu-hu-huni",
+      "category": "Animals",
+      "generated_at": "2026-12-09T23:42:01.942560"
     }
   ],
-  "last_updated": "2026-12-09T11:54:26.382193"
+  "last_updated": "2026-12-09T23:42:01.942562"
 }
