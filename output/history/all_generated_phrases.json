@@ -27516,7 +27516,28 @@
       "transliteration": "Tibayan mo, lilipas din ang bagyo.",
       "category": "Strength",
       "generated_at": "2026-12-09T02:01:36.442745"
+    },
+    {
+      "english": "I’ll call you after class, okay?",
+      "filipino": "Tatawagan kita pagkatapos ng klase, okay?",
+      "transliteration": "Ta-ta-wa-gan ki-ta pa-gka-ta-pos ng kla-se, o-key?",
+      "category": "Time",
+      "generated_at": "2026-12-09T11:54:26.382176"
+    },
+    {
+      "english": "Wait, let me check the time.",
+      "filipino": "Sandali, titingnan ko muna ang oras.",
+      "transliteration": "San-da-li, ti-ti-gnan ko mu-na ang o-ras.",
+      "category": "Time",
+      "generated_at": "2026-12-09T11:54:26.382189"
+    },
+    {
+      "english": "We still have time, don’t rush.",
+      "filipino": "May oras pa tayo, huwag magmadali.",
+      "transliteration": "May o-ras pa ta-yo, hu-wag mag-ma-da-li.",
+      "category": "Time",
+      "generated_at": "2026-12-09T11:54:26.382191"
     }
   ],
-  "last_updated": "2026-12-09T02:01:36.442746"
+  "last_updated": "2026-12-09T11:54:26.382193"
 }
