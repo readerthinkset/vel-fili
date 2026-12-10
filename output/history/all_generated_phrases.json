@@ -27579,7 +27579,28 @@
       "transliteration": "Nag-ka-ka-ma-li ka, tu-loy lang.",
       "category": "Purpose",
       "generated_at": "2026-12-10T06:23:22.996297"
+    },
+    {
+      "english": "There’s a fire, please get out now.",
+      "filipino": "May sunog, lumabas na kayo ngayon.",
+      "transliteration": "May sunog, lumabas na kayo ngayon.",
+      "category": "Emergency",
+      "generated_at": "2026-12-10T14:48:05.708100"
+    },
+    {
+      "english": "Call for help, I need assistance.",
+      "filipino": "Tawag kayo ng tulong, kailangan ko ng help.",
+      "transliteration": "Tawag kayo ng tulong, kailangan ko ng help.",
+      "category": "Emergency",
+      "generated_at": "2026-12-10T14:48:05.708130"
+    },
+    {
+      "english": "I think there’s gas, shut it off.",
+      "filipino": "Mukhang may gas, patayin muna.",
+      "transliteration": "Mukhang may gas, patayin muna.",
+      "category": "Emergency",
+      "generated_at": "2026-12-10T14:48:05.708132"
     }
   ],
-  "last_updated": "2026-12-10T06:23:22.996299"
+  "last_updated": "2026-12-10T14:48:05.708134"
 }
