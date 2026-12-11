@@ -27600,7 +27600,28 @@
       "transliteration": "Mukhang may gas, patayin muna.",
       "category": "Emergency",
       "generated_at": "2026-12-10T14:48:05.708132"
+    },
+    {
+      "english": "Try answering, kahit simple lang.",
+      "filipino": "Sige, sagutin mo, kahit simple lang.",
+      "transliteration": "Sige, sasagutin mo, kahit simple lang",
+      "category": "Education",
+      "generated_at": "2026-12-11T01:55:48.812155"
+    },
+    {
+      "english": "Repeat it, then ask again politely.",
+      "filipino": "Ulitin mo, tapos tanong ulit, please.",
+      "transliteration": "Ulit-in mo, tapos tanong ulit, please",
+      "category": "Education",
+      "generated_at": "2026-12-11T01:55:48.812169"
+    },
+    {
+      "english": "Say it with feeling, wag madaliin.",
+      "filipino": "Bigkasin mo nang may damdamin, wag madaliin.",
+      "transliteration": "Bigkas-in mo nang may damdamin, wag madaliin",
+      "category": "Education",
+      "generated_at": "2026-12-11T01:55:48.812172"
     }
   ],
-  "last_updated": "2026-12-10T14:48:05.708134"
+  "last_updated": "2026-12-11T01:55:48.812174"
 }
