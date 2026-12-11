@@ -27642,7 +27642,28 @@
       "transliteration": "Wala lang, kaya pa natin ’to.",
       "category": "Common Expressions",
       "generated_at": "2026-12-11T08:10:53.576400"
+    },
+    {
+      "english": "Know your expenses, then decide.",
+      "filipino": "Alamin muna ang gastos, saka magdesisyon.",
+      "transliteration": "Ah-lah-min mu-na ang gas-tos, sa-ka mag-de-si-syon",
+      "category": "Finance",
+      "generated_at": "2026-12-11T15:38:51.046237"
+    },
+    {
+      "english": "List bills, para di ka mahuli.",
+      "filipino": "Ilista ang mga bayarin, para di ka mahuli.",
+      "transliteration": "I-lee-sta ang mga ba-ya-rin, pa-ra di ka ma-hu-lee",
+      "category": "Finance",
+      "generated_at": "2026-12-11T15:38:51.046256"
+    },
+    {
+      "english": "Set aside for emergencies, please.",
+      "filipino": "Magtabi muna para sa emergency, ha.",
+      "transliteration": "Mag-ta-bi mu-na pa-ra sa e-mur-jen-si, ha",
+      "category": "Finance",
+      "generated_at": "2026-12-11T15:38:51.046259"
     }
   ],
-  "last_updated": "2026-12-11T08:10:53.576403"
+  "last_updated": "2026-12-11T15:38:51.046262"
 }
