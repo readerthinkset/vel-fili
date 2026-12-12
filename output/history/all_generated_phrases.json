@@ -27684,7 +27684,28 @@
       "transliteration": "Paki-check muna yung part mo, saka mo koi-message.",
       "category": "Work",
       "generated_at": "2026-12-12T01:52:59.804077"
+    },
+    {
+      "english": "Listen carefully, then repeat after me.",
+      "filipino": "Makinig nang mabuti, ulitin mo pagkatapos ako.",
+      "transliteration": "Ma-KINIG nang ma-BUti, uLI-tin mo pag-ka-TAPOS a-ko",
+      "category": "Directions",
+      "generated_at": "2026-12-12T08:23:33.699768"
+    },
+    {
+      "english": "Try saying it slowly, okay?",
+      "filipino": "Subukan mong bigkasin nang dahan-dahan, ha?",
+      "transliteration": "Su-BU-kan mong bi-KASIN nang da-HAN-da-HAN, ha",
+      "category": "Directions",
+      "generated_at": "2026-12-12T08:23:33.699783"
+    },
+    {
+      "english": "Look at my mouth, then try.",
+      "filipino": "Tingnan mo ang labi ko, tapos subukan.",
+      "transliteration": "Ting-NAN mo ang la-BI ko, ta-POS su-BU-kan",
+      "category": "Directions",
+      "generated_at": "2026-12-12T08:23:33.699785"
     }
   ],
-  "last_updated": "2026-12-12T01:52:59.804079"
+  "last_updated": "2026-12-12T08:23:33.699787"
 }
