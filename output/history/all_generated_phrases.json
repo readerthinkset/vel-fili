@@ -27768,7 +27768,28 @@
       "transliteration": "Magtiwala ka, kahit mabagal.",
       "category": "Confidence",
       "generated_at": "2026-12-13T06:34:58.225797"
+    },
+    {
+      "english": "I got this, kahit maliit lang.",
+      "filipino": "Kayang-kaya ko, kahit maliit lang.",
+      "transliteration": "Kay-ang-kaya ko, kahit ma-liit lang",
+      "category": "Joy",
+      "generated_at": "2026-12-13T13:46:36.557017"
+    },
+    {
+      "english": "Ngiti lang, tuloy ang laban.",
+      "filipino": "Ngiti lang, tuloy ang laban.",
+      "transliteration": "Ngiti lang, tuloy ang laban",
+      "category": "Joy",
+      "generated_at": "2026-12-13T13:46:36.557034"
+    },
+    {
+      "english": "Kumusta ka? Ayos lang pala.",
+      "filipino": "Kumusta ka? Okay pala.",
+      "transliteration": "Ku-mus-ta ka? O-kay pa-la",
+      "category": "Joy",
+      "generated_at": "2026-12-13T13:46:36.557036"
     }
   ],
-  "last_updated": "2026-12-13T06:34:58.225799"
+  "last_updated": "2026-12-13T13:46:36.557039"
 }
