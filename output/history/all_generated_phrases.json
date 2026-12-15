@@ -27894,7 +27894,28 @@
       "transliteration": "Sa-na puno ng ta-wa ang holi-day mo",
       "category": "Holidays",
       "generated_at": "2026-12-15T12:57:36.074968"
+    },
+    {
+      "english": "You can do it, ulit lang.",
+      "filipino": "Kaya mo yan, ulit lang.",
+      "transliteration": "Kaya mo yan, ulit lang.",
+      "category": "Success",
+      "generated_at": "2026-12-15T19:47:28.683088"
+    },
+    {
+      "english": "Slow down, then say it right.",
+      "filipino": "Dahan-dahan, sabihin mo nang tama.",
+      "transliteration": "Dahan-dahan, sabihin mo nang tama.",
+      "category": "Success",
+      "generated_at": "2026-12-15T19:47:28.683103"
+    },
+    {
+      "english": "Go ahead, subukan mo lang.",
+      "filipino": "Sige, subukan mo lang.",
+      "transliteration": "Sige, subukan mo lang.",
+      "category": "Success",
+      "generated_at": "2026-12-15T19:47:28.683104"
     }
   ],
-  "last_updated": "2026-12-15T12:57:36.074971"
+  "last_updated": "2026-12-15T19:47:28.683105"
 }
