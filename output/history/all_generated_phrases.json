@@ -27915,7 +27915,28 @@
       "transliteration": "Sige, subukan mo lang.",
       "category": "Success",
       "generated_at": "2026-12-15T19:47:28.683104"
+    },
+    {
+      "english": "Keep calm, stay aware of your balance.",
+      "filipino": "Manatiling kalmado, alalay ang balanse.",
+      "transliteration": "Mana-ti-ling kal-ma-do, a-la-lay ang ba-lan-se",
+      "category": "Balance",
+      "generated_at": "2026-12-16T03:54:45.855722"
+    },
+    {
+      "english": "Feel steady, then adjust your pace.",
+      "filipino": "Maging steady, saka ayusin ang takbo.",
+      "transliteration": "Ma-ging stea-dy, sa-ka a-yu-sin ang tak-bo",
+      "category": "Balance",
+      "generated_at": "2026-12-16T03:54:45.855737"
+    },
+    {
+      "english": "Slow breath in, slow move out.",
+      "filipino": "Dahan-dahang hinga, dahan-dahang kilos.",
+      "transliteration": "Da-han-da-han-gang hi-nga, da-han-da-han-gang ki-los",
+      "category": "Balance",
+      "generated_at": "2026-12-16T03:54:45.855739"
     }
   ],
-  "last_updated": "2026-12-15T19:47:28.683105"
+  "last_updated": "2026-12-16T03:54:45.855741"
 }
