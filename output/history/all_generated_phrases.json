@@ -27936,7 +27936,28 @@
       "transliteration": "Da-han-da-han-gang hi-nga, da-han-da-han-gang ki-los",
       "category": "Balance",
       "generated_at": "2026-12-16T03:54:45.855739"
+    },
+    {
+      "english": "Take a breather, then keep going.",
+      "filipino": "Kumapit muna sa hinga, tapos tuloy.",
+      "transliteration": "Ku-ma-pit mu-na sa hi-nga, ta-pos tu-loy.",
+      "category": "Health",
+      "generated_at": "2026-12-16T07:45:50.970598"
+    },
+    {
+      "english": "Go easy today, your body needs it.",
+      "filipino": "Dahan-dahan lang ngayon, kailangan ka niya.",
+      "transliteration": "Da-han-da-han lang ngu-yon, ki-nee-la-ka ni-ya.",
+      "category": "Health",
+      "generated_at": "2026-12-16T07:45:50.970614"
+    },
+    {
+      "english": "Drink water, kahit paunti-unti lang.",
+      "filipino": "Uminom ng tubig, kahit paunti-unti.",
+      "transliteration": "U-mi-nom ng tu-big, kahit pauun-ti-unti.",
+      "category": "Health",
+      "generated_at": "2026-12-16T07:45:50.970615"
     }
   ],
-  "last_updated": "2026-12-16T03:54:45.855741"
+  "last_updated": "2026-12-16T07:45:50.970616"
 }
