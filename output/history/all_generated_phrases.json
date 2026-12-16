@@ -27957,7 +27957,28 @@
       "transliteration": "U-mi-nom ng tu-big, kahit pauun-ti-unti.",
       "category": "Health",
       "generated_at": "2026-12-16T07:45:50.970615"
+    },
+    {
+      "english": "Be brave, kahit nanginginig ka.",
+      "filipino": "Maging matapang, kahit nanginginig ka.",
+      "transliteration": "May-ging ma-ta-pang, kahit na-nge-ngi-ngi ka.",
+      "category": "Courage",
+      "generated_at": "2026-12-16T11:54:28.753732"
+    },
+    {
+      "english": "Ask first, you’re not alone.",
+      "filipino": "Magtanong ka muna, hindi ka nag-iisa.",
+      "transliteration": "Mag-ta-ñong ka mu-na, hin-di ka nag-ee-i-sa.",
+      "category": "Courage",
+      "generated_at": "2026-12-16T11:54:28.753747"
+    },
+    {
+      "english": "Say it now, don’t wait.",
+      "filipino": "Sabihin mo na, huwag mamaya.",
+      "transliteration": "Sa-bi-hin mo na, hu-wag ma-ma-ya.",
+      "category": "Courage",
+      "generated_at": "2026-12-16T11:54:28.753748"
     }
   ],
-  "last_updated": "2026-12-16T07:45:50.970616"
+  "last_updated": "2026-12-16T11:54:28.753749"
 }
