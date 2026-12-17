@@ -28041,7 +28041,28 @@
       "transliteration": "Saan may pagpaparentahan ng bisikleta malapit?",
       "category": "Travel",
       "generated_at": "2026-12-17T06:26:59.574257"
+    },
+    {
+      "english": "Sinigang na baboy, super asim nito.",
+      "filipino": "Sinigang na baboy, super asim nito.",
+      "transliteration": "Si-nig-ang na ba-bauy, su-per a-sim ni-to.",
+      "category": "Food",
+      "generated_at": "2026-12-17T15:21:08.605914"
+    },
+    {
+      "english": "Try this beef kare-kare, peanuty talaga.",
+      "filipino": "Try this beef kare-kare, peanuty talaga.",
+      "transliteration": "Trai dis beef ka-re-ka-re, peh-nu-ti ta-la-ga.",
+      "category": "Food",
+      "generated_at": "2026-12-17T15:21:08.605929"
+    },
+    {
+      "english": "This pork barbecue, amoy na amoy talaga.",
+      "filipino": "Tong pork barbecue, amoy na amoy talaga.",
+      "transliteration": "Tong pork bar-be-que, a-moy na a-moy ta-la-ga.",
+      "category": "Food",
+      "generated_at": "2026-12-17T15:21:08.605931"
     }
   ],
-  "last_updated": "2026-12-17T06:26:59.574259"
+  "last_updated": "2026-12-17T15:21:08.605932"
 }
