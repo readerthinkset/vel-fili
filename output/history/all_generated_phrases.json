@@ -28020,7 +28020,28 @@
       "transliteration": "Okay lang magtanong, walang nahihiya.",
       "category": "Kindness",
       "generated_at": "2026-12-16T23:25:17.699073"
+    },
+    {
+      "english": "How do I get to that beach?",
+      "filipino": "Paano pumunta sa beach na iyon?",
+      "transliteration": "Paano pumunta sa beach na iyon?",
+      "category": "Travel",
+      "generated_at": "2026-12-17T06:26:59.574244"
+    },
+    {
+      "english": "Is it okay to walk barefoot here?",
+      "filipino": "Pwede bang maglakad nang walang sapatos dito?",
+      "transliteration": "Pwede bang maglakad nang walang sapatos dito?",
+      "category": "Travel",
+      "generated_at": "2026-12-17T06:26:59.574255"
+    },
+    {
+      "english": "Where can I rent a bicycle nearby?",
+      "filipino": "Saan may pagpaparentahan ng bisikleta malapit?",
+      "transliteration": "Saan may pagpaparentahan ng bisikleta malapit?",
+      "category": "Travel",
+      "generated_at": "2026-12-17T06:26:59.574257"
     }
   ],
-  "last_updated": "2026-12-16T23:25:17.699074"
+  "last_updated": "2026-12-17T06:26:59.574259"
 }
