@@ -28125,7 +28125,28 @@
       "transliteration": "Re-lee-bed ah-ko, finally may klaro na",
       "category": "Feelings",
       "generated_at": "2026-12-18T15:17:28.965086"
+    },
+    {
+      "english": "What’s the best dish here, po?",
+      "filipino": "Ano po yung pinaka-best na ulam dito?",
+      "transliteration": "Ano po yung pinaka-best na ulam dito?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-18T20:45:09.435752"
+    },
+    {
+      "english": "Do you have something not too spicy?",
+      "filipino": "Meron po ba kayong hindi masyadong maanghang?",
+      "transliteration": "Meron po ba kayong hindi masyadong maanghang?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-18T20:45:09.435763"
+    },
+    {
+      "english": "Can I get the chicken adobo?",
+      "filipino": "Pwede po ba yung chicken adobo?",
+      "transliteration": "Pwede po ba yung chicken adobo?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-18T20:45:09.435765"
     }
   ],
-  "last_updated": "2026-12-18T15:17:28.965088"
+  "last_updated": "2026-12-18T20:45:09.435767"
 }
