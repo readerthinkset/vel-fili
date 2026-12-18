@@ -28104,7 +28104,28 @@
       "transliteration": "Kaya kong patawarin, kahit masakit pa.",
       "category": "Forgiveness",
       "generated_at": "2026-12-18T05:47:52.116505"
+    },
+    {
+      "english": "I feel okay, pero medyo kinakabahan.",
+      "filipino": "Okay lang ako, pero medyo kinakabahan.",
+      "transliteration": "Okay lang ah-ko, pero medyo kinakabahan",
+      "category": "Feelings",
+      "generated_at": "2026-12-18T15:17:28.965072"
+    },
+    {
+      "english": "I’m a bit tense, right now.",
+      "filipino": "Medyo tense ako, ngayon lang.",
+      "transliteration": "Medyo tense ah-ko, ngayon lang",
+      "category": "Feelings",
+      "generated_at": "2026-12-18T15:17:28.965084"
+    },
+    {
+      "english": "I feel relieved, finally may klaro.",
+      "filipino": "Relieved ako, finally may klaro na.",
+      "transliteration": "Re-lee-bed ah-ko, finally may klaro na",
+      "category": "Feelings",
+      "generated_at": "2026-12-18T15:17:28.965086"
     }
   ],
-  "last_updated": "2026-12-18T05:47:52.116506"
+  "last_updated": "2026-12-18T15:17:28.965088"
 }
