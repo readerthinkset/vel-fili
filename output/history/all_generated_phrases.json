@@ -28146,7 +28146,28 @@
       "transliteration": "Pwede po ba yung chicken adobo?",
       "category": "Restaurant",
       "generated_at": "2026-12-18T20:45:09.435765"
+    },
+    {
+      "english": "There’s danger ahead, please keep moving.",
+      "filipino": "May panganib sa unahan, pakiusap, magpatuloy.",
+      "transliteration": "May panganib sa unahan, pakiusap, magpatuloy.",
+      "category": "Emergency",
+      "generated_at": "2026-12-19T05:39:06.501397"
+    },
+    {
+      "english": "Please clear the area, step back.",
+      "filipino": "Linisan niyo muna, umurong sandali.",
+      "transliteration": "Linisan niyo muna, umurong sandali.",
+      "category": "Emergency",
+      "generated_at": "2026-12-19T05:39:06.501415"
+    },
+    {
+      "english": "Watch out, something might fall.",
+      "filipino": "Mag-ingat, baka may mahulog.",
+      "transliteration": "Mag-ingat, baka may mahulog.",
+      "category": "Emergency",
+      "generated_at": "2026-12-19T05:39:06.501417"
     }
   ],
-  "last_updated": "2026-12-18T20:45:09.435767"
+  "last_updated": "2026-12-19T05:39:06.501419"
 }
