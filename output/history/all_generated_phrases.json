@@ -28167,7 +28167,28 @@
       "transliteration": "Mag-ingat, baka may mahulog.",
       "category": "Emergency",
       "generated_at": "2026-12-19T05:39:06.501417"
+    },
+    {
+      "english": "Be patient, kaya mo rin ito.",
+      "filipino": "Pasensya ka lang, kaya mo rin ito.",
+      "transliteration": "Pa-sen-sya ka lang, ka-ya mo rin i-to.",
+      "category": "Patience",
+      "generated_at": "2026-12-19T14:32:39.871202"
+    },
+    {
+      "english": "Slow down, hindi ka nag-iisa.",
+      "filipino": "Ibagal mo lang, hindi ka nag-iisa.",
+      "transliteration": "I-ba-gal mo lang, hin-di ka na-gii-sa.",
+      "category": "Patience",
+      "generated_at": "2026-12-19T14:32:39.871210"
+    },
+    {
+      "english": "Pagbigyan mo muna ang oras.",
+      "filipino": "Bigyan mo muna ng oras.",
+      "transliteration": "Bi-gyan mo mu-na ng o-ras.",
+      "category": "Patience",
+      "generated_at": "2026-12-19T14:32:39.871212"
     }
   ],
-  "last_updated": "2026-12-19T05:39:06.501419"
+  "last_updated": "2026-12-19T14:32:39.871213"
 }
