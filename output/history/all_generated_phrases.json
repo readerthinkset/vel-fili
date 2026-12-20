@@ -28251,7 +28251,28 @@
       "transliteration": "Dumadaloy nang malinaw, sa makinis na bato.",
       "category": "Nature",
       "generated_at": "2026-12-20T14:47:17.564472"
+    },
+    {
+      "english": "A kitten purrs, when you pet it.",
+      "filipino": "Purr nang purr ang kuting kapag hinahaplos mo.",
+      "transliteration": "Purr nang purr ang kuting kapag hinahaplos mo.",
+      "category": "Animals",
+      "generated_at": "2026-12-20T20:15:22.268046"
+    },
+    {
+      "english": "A rooster struts, before the sun rises.",
+      "filipino": "Naglalakad ang tandang, bago sumikat ang araw.",
+      "transliteration": "Naglalakad ang tandang, bago sumikat ang araw.",
+      "category": "Animals",
+      "generated_at": "2026-12-20T20:15:22.268057"
+    },
+    {
+      "english": "A hen clucks, and keeps walking.",
+      "filipino": "Kumakalam ang manok, at tuloy lang sa lakad.",
+      "transliteration": "Kumakalam ang manok, at tuloy lang sa lakad.",
+      "category": "Animals",
+      "generated_at": "2026-12-20T20:15:22.268059"
     }
   ],
-  "last_updated": "2026-12-20T14:47:17.564474"
+  "last_updated": "2026-12-20T20:15:22.268061"
 }
