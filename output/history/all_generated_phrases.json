@@ -28314,7 +28314,28 @@
       "transliteration": "U-a-lis ta-yo pag re-a-di na la-hat",
       "category": "Time",
       "generated_at": "2026-12-21T18:10:04.188852"
+    },
+    {
+      "english": "Hi there, kamusta ka?",
+      "filipino": "Uy, kamusta ka?",
+      "transliteration": "Uy, kamusta ka?",
+      "category": "Greetings",
+      "generated_at": "2026-12-21T23:12:56.444711"
+    },
+    {
+      "english": "Good to see you again, ha?",
+      "filipino": "Ang saya ulit makitang ikaw.",
+      "transliteration": "Ang saya ulit makitang ikaw.",
+      "category": "Greetings",
+      "generated_at": "2026-12-21T23:12:56.444723"
+    },
+    {
+      "english": "Welcome po, ingat ka ha.",
+      "filipino": "Maligayang pagdating, ingat ka ha.",
+      "transliteration": "Maligayang pagdating, ingat ka ha.",
+      "category": "Greetings",
+      "generated_at": "2026-12-21T23:12:56.444725"
     }
   ],
-  "last_updated": "2026-12-21T18:10:04.188854"
+  "last_updated": "2026-12-21T23:12:56.444727"
 }
