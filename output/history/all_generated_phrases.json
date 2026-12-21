@@ -28293,7 +28293,28 @@
       "transliteration": "Bagay na bagay sa kanya yung dress.",
       "category": "Clothes",
       "generated_at": "2026-12-21T06:06:28.017036"
+    },
+    {
+      "english": "Hold on, I’ll be right there.",
+      "filipino": "Sandali, nandito na ako.",
+      "transliteration": "San-da-li, nan-di-to na a-ko",
+      "category": "Time",
+      "generated_at": "2026-12-21T18:10:04.188838"
+    },
+    {
+      "english": "Give me a second, okay?",
+      "filipino": "Sandali lang, ha?",
+      "transliteration": "San-da-li lang, ha",
+      "category": "Time",
+      "generated_at": "2026-12-21T18:10:04.188850"
+    },
+    {
+      "english": "We’ll leave after everyone’s ready.",
+      "filipino": "Ualis tayo pag ready na lahat.",
+      "transliteration": "U-a-lis ta-yo pag re-a-di na la-hat",
+      "category": "Time",
+      "generated_at": "2026-12-21T18:10:04.188852"
     }
   ],
-  "last_updated": "2026-12-21T06:06:28.017037"
+  "last_updated": "2026-12-21T18:10:04.188854"
 }
