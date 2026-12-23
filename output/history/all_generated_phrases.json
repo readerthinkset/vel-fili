@@ -28440,7 +28440,28 @@
       "transliteration": "May ma-li pa rin, pe-ro na-tu-too ka.",
       "category": "Confidence",
       "generated_at": "2026-12-23T15:58:54.603434"
+    },
+    {
+      "english": "How much is this one?",
+      "filipino": "Magkano po itong isa?",
+      "transliteration": "Mah-gkano po itong i-sa?",
+      "category": "Shopping",
+      "generated_at": "2026-12-23T21:28:23.946038"
+    },
+    {
+      "english": "Do you have this in small?",
+      "filipino": "Meron ba nito sa small?",
+      "transliteration": "Me-ron ba ni-to sa small?",
+      "category": "Shopping",
+      "generated_at": "2026-12-23T21:28:23.946052"
+    },
+    {
+      "english": "Can I try it right now?",
+      "filipino": "Pwede ko bang itry ngayon?",
+      "transliteration": "Pwo-de ko bang i-try nga-yon?",
+      "category": "Shopping",
+      "generated_at": "2026-12-23T21:28:23.946054"
     }
   ],
-  "last_updated": "2026-12-23T15:58:54.603436"
+  "last_updated": "2026-12-23T21:28:23.946056"
 }
