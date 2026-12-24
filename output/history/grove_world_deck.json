@@ -1,13 +1,11 @@
 {
   "deck": [
-    "desert",
     "orchard",
     "sakura",
     "bamboo",
     "sunflower"
   ],
   "recent": [
-    "rainbow",
     "lavender",
     "savanna",
     "autumn",
@@ -16,7 +14,8 @@
     "tulips",
     "snow",
     "mushroom",
-    "sunset"
+    "sunset",
+    "desert"
   ],
-  "updated": "2026-12-23T21:28:15.196761"
+  "updated": "2026-12-24T06:36:47.429902"
 }
