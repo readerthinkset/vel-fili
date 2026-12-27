@@ -28671,7 +28671,28 @@
       "transliteration": "Gaw-in mo lang, yung MA-liit, ma-SAA-ya ka na.",
       "category": "Happiness",
       "generated_at": "2026-12-27T06:21:43.930471"
+    },
+    {
+      "english": "I have one reason to stay.",
+      "filipino": "May isang dahilan para manatili.",
+      "transliteration": "May i-sang da-hilan pa-ra ma-natili.",
+      "category": "Numbers",
+      "generated_at": "2026-12-27T15:36:43.386600"
+    },
+    {
+      "english": "Just give me two minutes, please.",
+      "filipino": "Bigyan mo ko ng dalawang minuto, please.",
+      "transliteration": "Bi-gyan mo ko ng da-wa-ang mi-nu-to, please.",
+      "category": "Numbers",
+      "generated_at": "2026-12-27T15:36:43.386615"
+    },
+    {
+      "english": "We need three more tickets for tonight.",
+      "filipino": "Kailangan natin ng tatlong ticket pa ngayong gabi.",
+      "transliteration": "Kailan-gan na-tin ng ta-tlong tick-et pa nga-yong ga-bi.",
+      "category": "Numbers",
+      "generated_at": "2026-12-27T15:36:43.386616"
     }
   ],
-  "last_updated": "2026-12-27T06:21:43.930473"
+  "last_updated": "2026-12-27T15:36:43.386618"
 }
