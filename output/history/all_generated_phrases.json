@@ -28692,7 +28692,28 @@
       "transliteration": "Kailan-gan na-tin ng ta-tlong tick-et pa nga-yong ga-bi.",
       "category": "Numbers",
       "generated_at": "2026-12-27T15:36:43.386616"
+    },
+    {
+      "english": "I forgive you, and I’m letting go.",
+      "filipino": "Pinapatawad na kita, at pinakawalan ko na.",
+      "transliteration": "Pina-pa-tawad na ki-ya, at pi-na-ka-walan ko na",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-27T20:53:56.817876"
+    },
+    {
+      "english": "I’ll try to understand, without holding back.",
+      "filipino": "I’ll try kong intindihin, nang walang tampo.",
+      "transliteration": "Ai-ill trai kong in-tin-dihin, nang wa-lang tam-po",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-27T20:53:56.817892"
+    },
+    {
+      "english": "Okay lang, hindi na kita pagbabawalan.",
+      "filipino": "Sige lang, hindi na kita hahawakan pa sa galit.",
+      "transliteration": "Sige lang, hin-di na ki-ta hahawakan pa sa ga-lit",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-27T20:53:56.817894"
     }
   ],
-  "last_updated": "2026-12-27T15:36:43.386618"
+  "last_updated": "2026-12-27T20:53:56.817897"
 }
