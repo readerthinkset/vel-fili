@@ -28818,7 +28818,28 @@
       "transliteration": "Matingkad na dilaw, parang sinag ng araw",
       "category": "Colors",
       "generated_at": "2026-12-29T16:45:04.067299"
+    },
+    {
+      "english": "Call for help, someone please.",
+      "filipino": "Tawag kayo ng tulong, pakiusap.",
+      "transliteration": "Tawag kayo ng tulong, pakiusap.",
+      "category": "Emergency",
+      "generated_at": "2026-12-29T22:20:27.964315"
+    },
+    {
+      "english": "Stop! Everyone, get away from here.",
+      "filipino": "Hinto! Lumayo kayo dito.",
+      "transliteration": "Hinto! Lumayo kayo dito.",
+      "category": "Emergency",
+      "generated_at": "2026-12-29T22:20:27.964330"
+    },
+    {
+      "english": "Please evacuate now, this way!",
+      "filipino": "Lisanin na natin ngayon, dito kayo!",
+      "transliteration": "Lisanin na natin ngayon, dito kayo!",
+      "category": "Emergency",
+      "generated_at": "2026-12-29T22:20:27.964331"
     }
   ],
-  "last_updated": "2026-12-29T16:45:04.067301"
+  "last_updated": "2026-12-29T22:20:27.964333"
 }
