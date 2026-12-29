@@ -28755,7 +28755,28 @@
       "transliteration": "Gusto ko, umaangat yung koro.",
       "category": "Music",
       "generated_at": "2026-12-28T19:24:11.725638"
+    },
+    {
+      "english": "Plan your gastos, bago ka bumili.",
+      "filipino": "Plánuhin mo muna ang gastos, bago ka bumili.",
+      "transliteration": "Planuhin mo muna ang gastos, bago ka bumili",
+      "category": "Finance",
+      "generated_at": "2026-12-29T00:45:00.707512"
+    },
+    {
+      "english": "Track your money, para hindi ka maligaw.",
+      "filipino": "I-track mo yung pera, para hindi ka maligaw.",
+      "transliteration": "I-track mo yung pera, para hindi ka maligaw",
+      "category": "Finance",
+      "generated_at": "2026-12-29T00:45:00.707527"
+    },
+    {
+      "english": "Set a goal, then save regularly.",
+      "filipino": "Mag-set ka ng goal, tapos magsave ka regularly.",
+      "transliteration": "Mag-set ka ng goal, tapos magsave ka regularly",
+      "category": "Finance",
+      "generated_at": "2026-12-29T00:45:00.707528"
     }
   ],
-  "last_updated": "2026-12-28T19:24:11.725640"
+  "last_updated": "2026-12-29T00:45:00.707530"
 }
