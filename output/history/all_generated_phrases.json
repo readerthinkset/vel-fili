@@ -28839,7 +28839,28 @@
       "transliteration": "Lisanin na natin ngayon, dito kayo!",
       "category": "Emergency",
       "generated_at": "2026-12-29T22:20:27.964331"
+    },
+    {
+      "english": "Can I have a clean fork, please?",
+      "filipino": "Pwede po, makahingi ng malinis na tinidor?",
+      "transliteration": "Pwede po, makahingi ng malinis na tinidor?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-30T07:04:12.637967"
+    },
+    {
+      "english": "Do you have bottled water, po?",
+      "filipino": "May bottled water po ba kayo?",
+      "transliteration": "May bottled water po ba kayo?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-30T07:04:12.637978"
+    },
+    {
+      "english": "What drinks do you recommend?",
+      "filipino": "Ano po yung mga inirerekomenda ninyong inumin?",
+      "transliteration": "Ano po yung mga inirerekomenda ninyong inumin?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-30T07:04:12.637980"
     }
   ],
-  "last_updated": "2026-12-29T22:20:27.964333"
+  "last_updated": "2026-12-30T07:04:12.637983"
 }
