@@ -28860,7 +28860,28 @@
       "transliteration": "Ano po yung mga inirerekomenda ninyong inumin?",
       "category": "Restaurant",
       "generated_at": "2026-12-30T07:04:12.637980"
+    },
+    {
+      "english": "Let's eat together, wag na mag-isa.",
+      "filipino": "Kain tayo, wag na mag-isa.",
+      "transliteration": "Kain tayo, wag na ma-gisa",
+      "category": "Culture",
+      "generated_at": "2026-12-30T17:05:46.996746"
+    },
+    {
+      "english": "Please, pahiram naman ng lapis.",
+      "filipino": "Paki-pahiram naman ng lapis.",
+      "transliteration": "Paki-pahiram naman ng lapis",
+      "category": "Culture",
+      "generated_at": "2026-12-30T17:05:46.996759"
+    },
+    {
+      "english": "No worries, next time na lang.",
+      "filipino": "Okay lang, next time na lang.",
+      "transliteration": "O-kei lang, next time na lang",
+      "category": "Culture",
+      "generated_at": "2026-12-30T17:05:46.996761"
     }
   ],
-  "last_updated": "2026-12-30T07:04:12.637983"
+  "last_updated": "2026-12-30T17:05:46.996762"
 }
