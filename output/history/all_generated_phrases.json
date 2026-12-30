@@ -28881,7 +28881,28 @@
       "transliteration": "O-kei lang, next time na lang",
       "category": "Culture",
       "generated_at": "2026-12-30T17:05:46.996761"
+    },
+    {
+      "english": "Hi, can I ask you something?",
+      "filipino": "Hi, pwede ba kitang tanungin?",
+      "transliteration": "Hi, pwede ba kitang tanungin?",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-30T22:20:36.877995"
+    },
+    {
+      "english": "Sure, go ahead, what do you need?",
+      "filipino": "Sige, ano ba kailangan mo?",
+      "transliteration": "Sige, ano ba kailangan mo?",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-30T22:20:36.878011"
+    },
+    {
+      "english": "Sorry, I didn’t understand you.",
+      "filipino": "Pasensya na, di kita naintindihan.",
+      "transliteration": "Pasensya na, di kita naintindihan.",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-30T22:20:36.878012"
     }
   ],
-  "last_updated": "2026-12-30T17:05:46.996762"
+  "last_updated": "2026-12-30T22:20:36.878013"
 }
