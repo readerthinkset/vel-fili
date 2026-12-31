@@ -28923,7 +28923,28 @@
       "transliteration": "Sa-LA-mat sa pag-SA-sagot mo a-GAD",
       "category": "Gratitude",
       "generated_at": "2026-12-31T07:07:48.837887"
+    },
+    {
+      "english": "Let’s start with today’s lesson.",
+      "filipino": "Simulan natin ang aralin natin ngayon.",
+      "transliteration": "See-MUH-lan na-tin ang ARAL-in na-tin NGAY-on",
+      "category": "Education",
+      "generated_at": "2026-12-31T16:41:53.267160"
+    },
+    {
+      "english": "How do you write that word?",
+      "filipino": "Paano isusulat ang salitang iyon?",
+      "transliteration": "PAH-no is-soo-SULAT ang saLI-tang ee-yon",
+      "category": "Education",
+      "generated_at": "2026-12-31T16:41:53.267176"
+    },
+    {
+      "english": "Read it again, slowly please.",
+      "filipino": "Basahin mo ulit, dahan-dahan lang, please.",
+      "transliteration": "BAH-sahin mo OO-lit, da-han-dahan lang, please",
+      "category": "Education",
+      "generated_at": "2026-12-31T16:41:53.267178"
     }
   ],
-  "last_updated": "2026-12-31T07:07:48.837889"
+  "last_updated": "2026-12-31T16:41:53.267179"
 }
