@@ -28902,7 +28902,28 @@
       "transliteration": "Pasensya na, di kita naintindihan.",
       "category": "Basic Phrases",
       "generated_at": "2026-12-30T22:20:36.878012"
+    },
+    {
+      "english": "Thank you so much, talagang malaking tulong.",
+      "filipino": "Salamat na salamat, talagang malaking tulong.",
+      "transliteration": "Sa-LA-mat na sa-LA-mat, ta-la-ga-ang LA-ki-bong TU-long",
+      "category": "Gratitude",
+      "generated_at": "2026-12-31T07:07:48.837871"
+    },
+    {
+      "english": "I really appreciate your effort, salamat.",
+      "filipino": "Talagang pinapahalagahan ko yung effort mo, salamat.",
+      "transliteration": "Ta-la-ga-ing pi-na-pa-ha-la-ga-han ko yung EF-fort mo, sa-LA-mat",
+      "category": "Gratitude",
+      "generated_at": "2026-12-31T07:07:48.837885"
+    },
+    {
+      "english": "Thank you for answering me right away.",
+      "filipino": "Salamat sa pagsagot mo agad.",
+      "transliteration": "Sa-LA-mat sa pag-SA-sagot mo a-GAD",
+      "category": "Gratitude",
+      "generated_at": "2026-12-31T07:07:48.837887"
     }
   ],
-  "last_updated": "2026-12-30T22:20:36.878013"
+  "last_updated": "2026-12-31T07:07:48.837889"
 }
